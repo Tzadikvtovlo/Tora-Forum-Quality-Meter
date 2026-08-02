@@ -1,13 +1,13 @@
 // ==UserScript==
 // @name         מד-איכות לפורום לתורה
 // @namespace    http://tampermonkey.net/
-// @version      1.1
+// @version      1.2
 // @description  מוסיף מד איכות (יחס תודות/הודעות) לחלונית פרופיל משתמש
 // @author       צדיק וטוב לו וההודי של gemini נטפרי
 // @match        https://tora-forum.co.il/*
 // @updateURL    https://raw.githubusercontent.com/Tzadikvtovlo/Tora-Forum-Quality-Meter/main/Tampermonkey.user.js
 // @downloadURL  https://raw.githubusercontent.com/Tzadikvtovlo/Tora-Forum-Quality-Meter/main/Tampermonkey.user.js
-// @icon         https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://tora-forum.co.il&size=64
+// @icon         https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://tora-forum.co.il&size=128
 // @grant        none
 // @connect      https://tora-forum.co.il/*
 // ==/UserScript==
