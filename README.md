@@ -1,10 +1,10 @@
-# Tora-Forum-Quality-Meter
+# Tora Forum Quality Meter
+
+סקריפט [Tampermonkey](https://www.tampermonkey.net/) להצגת מד איכות של הודעות/תודות לניקים ב[פורום לתורה](https://tora-forum.co.il/).
 
 להתקנה לחץ:
 
 https://github.com/Tzadikvtovlo/Tora-Forum-Quality-Meter/raw/refs/heads/main/Tampermonkey.user.js
-
-סקריפט Tampermonkey להצגת מד איכות של הודעות/תודות לניקים ב[פורום לתורה](https://tora-forum.co.il/).
 
 נוצר בסיוע צמוד של [gemini](https//gemini.google.com/app).
 
