@@ -1,11 +1,30 @@
+<div dir="rtl">
+
 # Tora Forum Quality Meter
 
-סקריפט [Tampermonkey](https://www.tampermonkey.net/) להצגת מד איכות של הודעות/תודות לניקים ב[פורום לתורה](https://tora-forum.co.il/).
+תוסף משתמש (**Tampermonkey / Violentmonkey**) המוסיף מדד איכות (יחס תודות להודעות) ישירות לחלונית הפרופיל המרחפת (Tooltip) של משתמשים ב**[פורום לתורה](https://tora-forum.co.il/)**.
 
-להתקנה לחץ:
+## התקנה מהירה
 
-https://github.com/Tzadikvtovlo/Tora-Forum-Quality-Meter/raw/refs/heads/main/Tampermonkey.user.js
+1. ודאו שמותקן בדפדפן תוסף ניהול סקריפטים ([Tampermonkey](https://www.tampermonkey.net/) או [Violentmonkey](https://violentmonkey.github.io/)).
+2. לחצו על הקישור הבא להתקנה ישירה:
 
-נוצר בסיוע צמוד של [gemini](https//gemini.google.com/app).
+👉 **[להתקנת מד-איכות לפורום לתורה (גרסה 1.3)](https://github.com/Tzadikvtovlo/Tora-Forum-Quality-Meter/raw/refs/heads/main/Tampermonkey.user.js)**
 
-הרעיון לסקריפט הגיע מ[בקשתו](https://tora-forum.co.il/threads/%D7%9E%D7%93%D7%93-%D7%94%D7%AA%D7%95%D7%93%D7%95%D7%AA.107354/#post-2149931) של [@עומד בשער](https://tora-forum.co.il/members/%D7%A2%D7%95%D7%9E%D7%93-%D7%91%D7%A9%D7%A2%D7%A8.4576/).
+> התוסף תומך בעדכונים אוטומטיים ישירות מהמאגר (`@updateURL`).
+
+## איך זה עובד?
+
+- בכל מעבר עכבר על שם משתמש בפורום לתורה (פתיחת חלונית הפרטים הצפה), הסקריפט קורא את נתוני ה**הודעות** וה**תודות** של המשתמש (כולל טיפול במספרים עם פסיקים כגון `1,500`).
+- מחשב את היחס (**תודות ÷ הודעות**) ומזריק שורת **מד איכות** מודגשת בתוך הנתונים, תוך מניעת כפילויות בריחוף חוזר ותמיכה בטעינה דינמית של הדף (`MutationObserver`).
+
+## קרדיטים
+
+- הרעיון לסקריפט הגיע מ[בקשתו](https://tora-forum.co.il/threads/%D7%9E%D7%93%D7%93-%D7%94%D7%AA%D7%95%D7%93%D7%95%D7%AA.107354/#post-2149931) של **[@עומד בשער](https://tora-forum.co.il/members/%D7%A2%D7%95%D7%9E%D7%93-%D7%91%D7%A9%D7%A2%D7%A8.4576/)**.
+- נוצר בסיוע של [Gemini](https://gemini.google.com/app).
+
+## רישיון
+
+הסקריפט מופץ תחת רישיון **שימוש אישי פרטי בלבד** (זמני וניתן לביטול) – כל הזכויות שמורות ל-**Tzadikvtovlo**, ללא הרשאה להעתיק, לשנות או להפיץ מחדש. לפרטים המלאים ראו את קובץ [LICENSE](LICENSE).
+
+</div>
